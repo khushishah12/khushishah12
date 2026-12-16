@@ -414,7 +414,6 @@ I'm always excited to collaborate on innovative projects, explore
 emerging technologies, conduct technical learning sessions and connect
 with people passionate about building impactful solutions.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-sage-rho-85.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/khushishah12)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khushi-shah-9820a9349)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heyitskhushishah@gmail.com)
