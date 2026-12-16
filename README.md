@@ -11,7 +11,6 @@ CSE](https://img.shields.io/badge/B.Tech-CSE_2024--2028-6C3483?style=for-the-bad
 ![Location](https://img.shields.io/badge/Location-Ahmedabad%2C_India-E67E22?style=for-the-badge)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/khushishah12)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-sage-rho-85.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khushi-shah-9820a9349)
 [![Email](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heyitskhushishah@gmail.com)
 
