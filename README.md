@@ -233,7 +233,10 @@ An end-to-end data engineering lakehouse pipeline using Databricks and PySpark.
 
 **Full-Stack Development | Real-Time Systems**
 
-\<p>   \<img src="[https://img.shields.io/badge/Full_Stack-3498DB?style=flat-square](https://img.shields.io/badge/Full_Stack-3498DB?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Top_Project-9B59B6?style=flat-square](https://img.shields.io/badge/Top_Project-9B59B6?style=flat-square)" /> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Full_Stack-3498DB?style=flat-square](https://img.shields.io/badge/Full_Stack-3498DB?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Top_Project-9B59B6?style=flat-square](https://img.shields.io/badge/Top_Project-9B59B6?style=flat-square)" />
+\</p>
 
 **Technologies:** TypeScript · React · Real-Time
 
@@ -334,19 +337,6 @@ A hackathon-focused full-stack platform for vendor and service coordination.
 
 ---
 
-## 🚀 Hackathons & Innovation
-
-### 🌾 FasalSetu — AI-Powered Agritech Platform
-
-**Smart India Hackathon 2025 | Internal Campus Round**
-
-- Secured a position in the Top 10 teams at the internal campus round.
-- Collaborated with Team Immutable Minds.
-- Worked on an agricultural solution designed to help farmers make informed crop decisions.
-- Received a Certificate of Appreciation.
-
----
-
 ## 💼 Experience & Leadership
 
 ### ☁️ Cybersecurity & Cloud Lead — GDG on Campus, Nirma University
@@ -411,24 +401,9 @@ A hackathon-focused full-stack platform for vendor and service coordination.
 
 I'm always excited to collaborate on innovative projects, explore emerging technologies, conduct technical learning sessions and connect with people passionate about building impactful solutions.
 
-\<p align="center">
-&#x20; \<a href="[https://my-portfolio-sage-rho-85.vercel.app/](https://my-portfolio-sage-rho-85.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7B7?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7B7?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/khushishah12](https://github.com/khushishah12)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/khushi-shah-9820a9349](https://linkedin.com/in/khushi-shah-9820a9349)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:heyitskhushishah\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://my-portfolio-sage-rho-85.vercel.app/](https://my-portfolio-sage-rho-85.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7B7?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7B7?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://github.com/khushishah12](https://github.com/khushishah12)">     \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://linkedin.com/in/khushi-shah-9820a9349](https://linkedin.com/in/khushi-shah-9820a9349)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:heyitskhushishah\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
-\<p align="center">
-&#x20; \<i>Building, learning and solving problems one project at a time.\</i>
-\</p>
+\<p align="center">   \<i>Building, learning and solving problems one project at a time.\</i> \</p>
 
 \<p align="center">
 &#x20; ⭐ Thanks for visiting my profile!
