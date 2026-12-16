@@ -26,8 +26,6 @@ intelligence, cybersecurity and data engineering.
 
 -   🎓 B.Tech Computer Science & Engineering (2024--2028).
 -   📊 CGPA: 8.77.
--   💻 Full-Stack Developer interested in scalable and performant
-    applications.
 -   🤖 Exploring Machine Learning, Deep Learning, Generative AI and
     Agentic AI.
 -   ☁️ Interested in Data Engineering, Cloud Computing and MLOps.
@@ -239,8 +237,6 @@ response and resource tracking.
 **Focus:** Full-Stack Development, Real-Time Applications and Emergency
 Coordination.
 
-🔗 [Repository](https://github.com/khushishah12/disaster-management) ·
-[Portfolio](https://my-portfolio-sage-rho-85.vercel.app/)
 
 ------------------------------------------------------------------------
 
@@ -322,13 +318,6 @@ reservation features.
 
 🔗 [Repository](https://github.com/khushishah12/TasteBite)
 
-### 🤝 VendorBridge
-
-A hackathon-focused full-stack platform for vendor and service
-coordination.
-
-🔗 [Repository](https://github.com/khushishah12/VendorBridge)
-
 ------------------------------------------------------------------------
 
 ## 🏆 Achievements & Recognition
@@ -340,20 +329,6 @@ coordination.
 -   📚 Secured **98.4% in SSC**.
 -   💻 Active competitive programmer on Codeforces, CodeChef and
     LeetCode.
-
-------------------------------------------------------------------------
-
-## 🚀 Hackathons & Innovation
-
-### 🌾 FasalSetu --- AI-Powered Agritech Platform
-
-**Smart India Hackathon 2025 \| Internal Campus Round**
-
--   Secured a position in the Top 10 teams at the internal campus round.
--   Collaborated with Team Immutable Minds.
--   Worked on an agricultural solution designed to help farmers make
-    informed crop decisions.
--   Received a Certificate of Appreciation.
 
 ------------------------------------------------------------------------
 
