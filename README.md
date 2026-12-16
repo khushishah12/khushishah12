@@ -7,7 +7,6 @@ SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=400
 University](https://img.shields.io/badge/Institute-Nirma_University-0077B5?style=for-the-badge)
 ![B.Tech
 CSE](https://img.shields.io/badge/B.Tech-CSE_2024--2028-6C3483?style=for-the-badge)
-![CGPA](https://img.shields.io/badge/CGPA-8.77-239B56?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Location-Ahmedabad%2C_India-E67E22?style=for-the-badge)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/khushishah12)
